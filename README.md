@@ -29,6 +29,7 @@ Last updated: 2026-10
 | [OpenRouter](https://openrouter.ai) | Multi-provider AI APIs | Yes | Broad model catalog |
 | [Kie](https://kie.ai) | Generative AI APIs | Check docs | Media and AI generation APIs |
 | [fal](https://fal.ai) | Media and generative AI | Check docs | Generative media APIs |
+| [Giky API](https://gikyapi.com/) | Image and video APIs for Wan, Seedance, Qwen-Image and Seedream | No | [Docs](https://gikyapi.com/docs/) · [Model catalog](https://gikyapi.com/api/catalog) |
 
 ## LLM APIs
 
