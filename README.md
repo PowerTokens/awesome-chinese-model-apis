@@ -29,6 +29,7 @@ Last updated: 2026-10
 | [OpenRouter](https://openrouter.ai) | Multi-provider AI APIs | Yes | Broad model catalog |
 | [Kie](https://kie.ai) | Generative AI APIs | Check docs | Media and AI generation APIs |
 | [fal](https://fal.ai) | Media and generative AI | Check docs | Generative media APIs |
+| [WorldRouter](https://worldrouter.ai) | Western and Chinese LLMs, image and video APIs | Yes | [Docs](https://worldrouter.ai/docs) · [Models](https://worldrouter.ai/models) |
 
 ## LLM APIs
 
