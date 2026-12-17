@@ -29,6 +29,7 @@ Last updated: 2026-10
 | [OpenRouter](https://openrouter.ai) | Multi-provider AI APIs | Yes | Broad model catalog |
 | [Kie](https://kie.ai) | Generative AI APIs | Check docs | Media and AI generation APIs |
 | [fal](https://fal.ai) | Media and generative AI | Check docs | Generative media APIs |
+| [MiniMax Direct Relay](https://relay.xawd.my.id/) | MiniMax text reasoning (M2.7, M2.5, M3, M3.1-Flash and highspeed variants) | Yes | [Docs](https://relay.xawd.my.id/BUYER_API.md) · [Pricing](https://relay.xawd.my.id/pricing.json) |
 
 ## LLM APIs
 
