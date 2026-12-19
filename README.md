@@ -29,6 +29,7 @@ Last updated: 2026-10
 | [OpenRouter](https://openrouter.ai) | Multi-provider AI APIs | Yes | Broad model catalog |
 | [Kie](https://kie.ai) | Generative AI APIs | Check docs | Media and AI generation APIs |
 | [fal](https://fal.ai) | Media and generative AI | Check docs | Generative media APIs |
+| [MixAI](https://imixai.xyz/) | DeepSeek, Qwen, Kimi and GLM | Yes | [Models](https://imixai.xyz/pricing) · [Endpoint formats](https://imixai.xyz/api/pricing) |
 
 ## LLM APIs
 
