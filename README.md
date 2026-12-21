@@ -29,6 +29,7 @@ Last updated: 2026-10
 | [OpenRouter](https://openrouter.ai) | Multi-provider AI APIs | Yes | Broad model catalog |
 | [Kie](https://kie.ai) | Generative AI APIs | Check docs | Media and AI generation APIs |
 | [fal](https://fal.ai) | Media and generative AI | Check docs | Generative media APIs |
+| [Ace Data Cloud](https://platform.acedata.cloud/) | Chinese chat and media model families, including Qwen, Wan and Seedance | Yes, for chat | [Quickstart](https://docs.acedata.cloud/en/quickstart) · [Models](https://platform.acedata.cloud/models) |
 
 ## LLM APIs
 
