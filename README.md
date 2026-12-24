@@ -29,6 +29,7 @@ Last updated: 2026-10
 | [OpenRouter](https://openrouter.ai) | Multi-provider AI APIs | Yes | Broad model catalog |
 | [Kie](https://kie.ai) | Generative AI APIs | Check docs | Media and AI generation APIs |
 | [fal](https://fal.ai) | Media and generative AI | Check docs | Generative media APIs |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | Self-hosted gateway for DeepSeek and other OpenAI-compatible APIs | Yes | [Docs](https://docs.ai.dtok.io) · MIT, Go + React |
 
 ## LLM APIs
 
