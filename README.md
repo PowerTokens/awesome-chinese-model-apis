@@ -29,6 +29,7 @@ Last updated: 2026-10
 | [OpenRouter](https://openrouter.ai) | Multi-provider AI APIs | Yes | Broad model catalog |
 | [Kie](https://kie.ai) | Generative AI APIs | Check docs | Media and AI generation APIs |
 | [fal](https://fal.ai) | Media and generative AI | Check docs | Generative media APIs |
+| [MartLLM](https://martllm.com) | Image, video, speech and music models from Chinese and Western providers, including Seedance and Kling | Yes, plus Anthropic-compatible | [Docs](https://martllm.com/docs) · [Prices](https://martllm.com/pricing) · Prepaid from a few dollars, card payment, no real-name step |
 
 ## LLM APIs
 
