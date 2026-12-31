@@ -139,7 +139,7 @@ A short practical guide. Rules change often, so check each provider's current do
 
 **Data and compliance.** Read each provider's terms and privacy policy for where requests are processed and stored, how long data is kept, and whether inputs are used for training. Mainland-hosted services follow Chinese law, including content moderation that can filter some prompts or outputs. If you handle personal or regulated data, check data-residency and cross-border transfer requirements (for example GDPR) before sending it.
 
-**Direct vs gateway.** You can integrate with each provider directly, or use a unified OpenAI-compatible gateway such as [PowerTokens](https://www.powertokens.ai/?utm_source=github&utm_medium=readme&utm_campaign=awesome) or [OpenRouter](https://openrouter.ai) to reach several Chinese models with one account, one API key and one billing method. Going direct gives you each provider's full feature set and terms. A gateway reduces integration and payment overhead but adds an intermediary, so compare model coverage, pricing, rate limits and data handling for your use case.
+**Direct vs gateway.** You can integrate with each provider directly, or use a unified OpenAI-compatible gateway such as [PowerTokens](https://www.powertokens.ai/?utm_source=github&utm_medium=readme&utm_campaign=awesome) or [OpenRouter](https://openrouter.ai) to reach several Chinese models with one account and one API key. Going direct gives you each provider's full feature set and terms. A gateway reduces integration and payment overhead but adds an intermediary, so compare model coverage, pricing, rate limits and data handling for your use case.
 
 ## Tool setup guides
 
@@ -218,7 +218,7 @@ The main families are Wan (Alibaba), Kling (Kuaishou), Hailuo / MiniMax H (MiniM
 
 ### Should I call providers directly or use a gateway?
 
-Going direct gives you each provider's full feature set and terms. A gateway reduces integration and payment overhead with one key and one bill, but adds an intermediary, so compare model coverage, pricing, rate limits and data handling for your use case.
+Going direct gives you each provider's full feature set and terms. A gateway reduces integration and payment overhead with one key, but adds an intermediary, so compare model coverage, pricing, rate limits and data handling for your use case.
 
 ## Contributing
 
